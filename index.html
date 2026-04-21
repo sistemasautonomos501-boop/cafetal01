@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cafetalera El Carmen – Café de altura cultivado con tradición y pasión en las montañas de México. Descubre nuestra historia, nuestros granos y nuestro proceso artesanal.">
+  <meta name="keywords" content="café mexicano, cafetalera, café de altura, café artesanal, El Carmen, Puebla">
+  <meta property="og:title" content="Cafetalera El Carmen | Café de Altura">
+  <meta property="og:description" content="Café cultivado con tradición entre las nubes de México.">
+  <meta property="og:image" content="images/cafetal01.png">
+  <title>Cafetalera El Carmen | Café de Altura</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Josefin+Sans:wght@300;400;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Floating Beans Background -->
+<div class="beans-canvas" id="beansCanvas"></div>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <span class="mobile-close" id="mobileClose">✕</span>
+  <a href="#inicio"     onclick="closeMobile()">Inicio</a>
+  <a href="#nosotros"   onclick="closeMobile()">Nosotros</a>
+  <a href="#proceso"    onclick="closeMobile()">Proceso</a>
+  <a href="#variedades" onclick="closeMobile()">Variedades</a>
+  <a href="#galeria"    onclick="closeMobile()">Galería</a>
+  <a href="#contacto"   onclick="closeMobile()">Contacto</a>
+</div>
+
+<!-- ==================== NAVEGACIÓN ==================== -->
+<nav id="mainNav">
+  <a href="#inicio" class="nav-logo">
+    <div class="nav-logo-icon">
+      <svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="21" cy="21" r="20" stroke="oklch(62% 0.14 55)" stroke-width="1.5"/>
+        <path d="M21 8 C21 8 14 16 14 22 C14 27.5 17 30 21 30 C25 30 28 27.5 28 22 C28 16 21 8 21 8Z" fill="oklch(62% 0.14 55)" opacity="0.85"/>
+        <line x1="21" y1="30" x2="21" y2="36" stroke="oklch(62% 0.14 55)" stroke-width="1.5"/>
+        <path d="M16 33 Q21 36 26 33" stroke="oklch(62% 0.14 55)" stroke-width="1.5" fill="none"/>
+      </svg>
+    </div>
+    El Carmen
+  </a>
+  <ul class="nav-links">
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#proceso">Proceso</a></li>
+    <li><a href="#variedades">Variedades</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a href="#contacto" class="nav-cta">Ordenar Ahora</a>
+  <div class="hamburger" id="hamburger" onclick="openMobile()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="inicio">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Cafetalera El Carmen · Sierra de Puebla</p>
+    <h1 class="hero-title" id="heroTitle">Café nacido<br>entre las <em>nubes</em></h1>
+    <p class="hero-subtitle" id="heroSubtitle">Cultivado a más de 1,600 metros de altitud, cosechado a mano con décadas de tradición familiar. El sabor del origen en cada taza.</p>
+    <div class="hero-actions">
+      <a href="#variedades" class="btn-primary">Explorar Variedades</a>
+      <a href="#proceso"    class="btn-outline">Nuestra Historia</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Descubrir
+  </div>
+</section>
+
+<!-- ==================== STATS BAR ==================== -->
+<div class="stats-bar" id="stats-bar">
+  <div class="stat-item reveal">
+    <span class="stat-number">+60</span>
+    <span class="stat-label">Años de Tradición</span>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:.1s">
+    <span class="stat-number">1,800m</span>
+    <span class="stat-label">Altitud de Cultivo</span>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:.2s">
+    <span class="stat-number">100%</span>
+    <span class="stat-label">Cosecha Manual</span>
+  </div>
+  <div class="stat-item reveal" style="transition-delay:.3s">
+    <span class="stat-number">Arábica</span>
+    <span class="stat-label">Variedad Premium</span>
+  </div>
+</div>
+
+<!-- ==================== NOSOTROS ==================== -->
+<section id="nosotros">
+  <div class="about">
+    <div class="about-visual reveal-left">
+      <img id="img-about-main" src="images/imagen02.png" alt="Cafetal al amanecer" class="about-img-main" loading="lazy">
+      <img src="images/imagen05.png" alt="Cosecha de cerezas" class="about-img-accent" loading="lazy">
+      <div class="about-badge">
+        <span class="badge-num">3ª</span>
+        Generación
+      </div>
+    </div>
+    <div class="about-content reveal-right">
+      <p class="section-eyebrow">Nuestra Historia</p>
+      <h2 class="section-title" id="aboutTitle">La tierra que<br>nos dio <em>raíces</em></h2>
+      <blockquote class="about-quote" id="aboutQuote">
+        "Cada grano es el resultado de un año entero de cuidado, lluvia, sol y paciencia. No vendemos café, compartimos la montaña."
+      </blockquote>
+      <p class="section-text" id="aboutText">
+        En las faldas de la Sierra Norte de Puebla, la familia Carmen ha cultivado café por más de seis décadas. Utilizando técnicas heredadas y enriquecidas por cada generación, nuestros granos crecen bajo la sombra de árboles nativos, en un ecosistema que respeta la tierra y celebra su don.
+      </p>
+      <div class="about-features">
+        <div class="about-feature"><span class="feature-dot"></span><span class="feature-text">Certificación orgánica en proceso</span></div>
+        <div class="about-feature"><span class="feature-dot"></span><span class="feature-text">Shade-grown bajo dosel nativo</span></div>
+        <div class="about-feature"><span class="feature-dot"></span><span class="feature-text">Proceso húmedo artesanal</span></div>
+        <div class="about-feature"><span class="feature-dot"></span><span class="feature-text">Selección cereza roja a mano</span></div>
+        <div class="about-feature"><span class="feature-dot"></span><span class="feature-text">Secado solar en camas africanas</span></div>
+        <div class="about-feature"><span class="feature-dot"></span><span class="feature-text">Tostado local por pedido</span></div>
+      </div>
+      <a href="#contacto" class="btn-primary" style="margin-top:12px;">Conocer más</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PROCESO ==================== -->
+<section class="process" id="proceso">
+  <div class="process-inner">
+    <div class="process-header reveal">
+      <p class="section-eyebrow">Del campo a tu taza</p>
+      <h2 class="section-title">Cuatro etapas,<br>un <em>resultado</em></h2>
+    </div>
+    <div class="process-grid">
+      <div class="process-step reveal" style="transition-delay:.1s">
+        <img src="images/cafetal01.png" alt="Cultivo" loading="lazy">
+        <div class="process-step-content">
+          <span class="step-number">01</span>
+          <h3 class="step-title">Cultivo</h3>
+          <p class="step-desc">Las plantas crecen protegidas por la sombra de árboles nativos a más de 1,600 metros, donde las noches frías ralentizan la maduración y concentran los azúcares.</p>
+        </div>
+      </div>
+      <div class="process-step reveal" style="transition-delay:.2s">
+        <img src="images/imagen05.png" alt="Cosecha" loading="lazy">
+        <div class="process-step-content">
+          <span class="step-number">02</span>
+          <h3 class="step-title">Cosecha</h3>
+          <p class="step-desc">Seleccionamos únicamente las cerezas en su punto óptimo de madurez. Sin atajos: cada rama se revisa múltiples veces durante la temporada.</p>
+        </div>
+      </div>
+      <div class="process-step reveal" style="transition-delay:.3s">
+        <img src="images/imagen03.png" alt="Beneficio" loading="lazy">
+        <div class="process-step-content">
+          <span class="step-number">03</span>
+          <h3 class="step-title">Beneficio</h3>
+          <p class="step-desc">Despulpado, fermentación controlada, lavado y secado solar cuidadoso. Cada lote es monitoreado para garantizar uniformidad y calidad excepcional.</p>
+        </div>
+      </div>
+      <div class="process-step reveal" style="transition-delay:.4s">
+        <img src="images/imagen_03.png" alt="Selección" loading="lazy">
+        <div class="process-step-content">
+          <span class="step-number">04</span>
+          <h3 class="step-title">Selección</h3>
+          <p class="step-desc">Antes del tostado, clasificamos por tamaño, densidad y color. Solo el mejor 20% lleva el nombre El Carmen en su empaque.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== VARIEDADES ==================== -->
+<section class="varieties" id="variedades">
+  <div class="varieties-header reveal">
+    <div>
+      <p class="section-eyebrow">Nuestros Cafés</p>
+      <h2 class="section-title">Variedades<br>de <em>excepción</em></h2>
+    </div>
+    <a href="#contacto" class="btn-outline">Ver todo el catálogo</a>
+  </div>
+  <div class="varieties-grid">
+    <div class="variety-card variety-card-featured reveal" style="transition-delay:.1s">
+      <img src="images/imagen02.png" alt="El Carmen Gran Reserva" class="variety-img" loading="lazy">
+      <div class="variety-body">
+        <p class="variety-tag">Insignia · Edición Limitada</p>
+        <h3 class="variety-name" id="variety1Name">Gran Reserva El Carmen</h3>
+        <p class="variety-desc" id="variety1Desc">Nuestra expresión máxima. Granos caracolillo seleccionados de las parcelas más altas, con fermentación extendida de 36 horas y secado en camas elevadas.</p>
+        <div class="variety-notes">
+          <span class="note-pill">Chocolate oscuro</span>
+          <span class="note-pill">Caramelo</span>
+          <span class="note-pill">Frutos rojos</span>
+          <span class="note-pill">Cuerpo intenso</span>
+        </div>
+      </div>
+    </div>
+    <div class="variety-card reveal" style="transition-delay:.2s">
+      <img src="images/imagen_04.png" alt="El Carmen Tradición" class="variety-img" loading="lazy">
+      <div class="variety-body">
+        <p class="variety-tag">Clásico · Todo el año</p>
+        <h3 class="variety-name">Tradición El Carmen</h3>
+        <p class="variety-desc">La esencia de seis décadas en una taza. Proceso húmedo clásico, tostado medio para equilibrio perfecto.</p>
+        <div class="variety-notes">
+          <span class="note-pill">Nuez</span>
+          <span class="note-pill">Avellana</span>
+          <span class="note-pill">Suave acidez</span>
+        </div>
+      </div>
+    </div>
+    <div class="variety-card reveal" style="transition-delay:.3s">
+      <img src="images/cafetal01.png" alt="El Carmen Natural" class="variety-img" loading="lazy">
+      <div class="variety-body">
+        <p class="variety-tag">Natural · Experimental</p>
+        <h3 class="variety-name">Natural El Carmen</h3>
+        <p class="variety-desc">Proceso natural en cama africana por 30 días. Complejidad frutal única que desafía las expectativas.</p>
+        <div class="variety-notes">
+          <span class="note-pill">Mango</span>
+          <span class="note-pill">Piña</span>
+          <span class="note-pill">Floral</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PARALLAX CTA ==================== -->
+<div class="parallax-cta" id="parallaxCta">
+  <div class="parallax-cta-bg" id="parallaxBg"></div>
+  <div class="parallax-cta-overlay"></div>
+  <div class="parallax-cta-content reveal">
+    <p class="section-eyebrow">Pedidos directos</p>
+    <h2 class="section-title">¿Listo para probar<br>el <em>origen</em>?</h2>
+    <p class="section-text">Enviamos a todo México. Café fresco, tostado por pedido, directo del productor al tostador.</p>
+    <a href="#contacto" class="btn-primary">Hacer mi pedido</a>
+  </div>
+</div>
+
+<!-- ==================== GALERÍA ==================== -->
+<section class="gallery" id="galeria">
+  <div class="gallery-inner">
+    <div class="gallery-header reveal">
+      <p class="section-eyebrow">Nuestra tierra</p>
+      <h2 class="section-title">El <em>alma</em> del cafetal</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" style="transition-delay:.05s"><img src="images/cafetal01.png"  alt="Cafetal amanecer"    loading="lazy"></div>
+      <div class="gallery-item reveal" style="transition-delay:.10s"><img src="images/imagen02.png"  alt="Cafetal real"       loading="lazy"></div>
+      <div class="gallery-item reveal" style="transition-delay:.15s"><img src="images/imagen03.png"  alt="Secado granos"     loading="lazy"></div>
+      <div class="gallery-item reveal" style="transition-delay:.20s"><img src="images/imagen_03.png" alt="Granos selección"  loading="lazy"></div>
+      <div class="gallery-item reveal" style="transition-delay:.25s"><img src="images/imagen_04.png" alt="Cosecha atardecer" loading="lazy"></div>
+      <div class="gallery-item reveal" style="transition-delay:.30s"><img src="images/imagen05.png"  alt="Cosecha manual"    loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CONTACTO ==================== -->
+<section id="contacto">
+  <div class="contact">
+    <div class="contact-info reveal-left">
+      <div>
+        <p class="section-eyebrow">Contáctanos</p>
+        <h2 class="section-title">Hablemos de<br><em>café</em></h2>
+      </div>
+      <p class="section-text">Ya sea un pedido mayorista, una visita al cafetal o simplemente una pregunta, estamos aquí.</p>
+      <div class="contact-detail">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="contact-detail-text">
+          <span class="contact-detail-label">Ubicación</span>
+          <span class="contact-detail-value">Sierra Norte de Puebla, México</span>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.59 9.09a19.79 19.79 0 01-3-8.57A2 2 0 012.56 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <div class="contact-detail-text">
+          <span class="contact-detail-label">WhatsApp</span>
+          <span class="contact-detail-value">+52 (222) 123 4567</span>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div class="contact-detail-text">
+          <span class="contact-detail-label">Email</span>
+          <span class="contact-detail-value">hola@cafetaleraelcarmen.com.mx</span>
+        </div>
+      </div>
+    </div>
+    <form class="contact-form reveal-right" onsubmit="handleForm(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Nombre</label>
+          <input class="form-input" type="text" placeholder="Tu nombre" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input class="form-input" type="email" placeholder="tu@email.com" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Asunto</label>
+        <input class="form-input" type="text" placeholder="¿En qué te podemos ayudar?">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Mensaje</label>
+        <textarea class="form-textarea" placeholder="Cuéntanos más..."></textarea>
+      </div>
+      <button type="submit" class="btn-primary" style="width:fit-content;padding:14px 40px;cursor:pointer;">Enviar mensaje</button>
+    </form>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo">
+        <div class="nav-logo-icon">
+          <svg viewBox="0 0 42 42" fill="none">
+            <circle cx="21" cy="21" r="20" stroke="oklch(62% 0.14 55)" stroke-width="1.5"/>
+            <path d="M21 8 C21 8 14 16 14 22 C14 27.5 17 30 21 30 C25 30 28 27.5 28 22 C28 16 21 8 21 8Z" fill="oklch(62% 0.14 55)" opacity="0.85"/>
+            <line x1="21" y1="30" x2="21" y2="36" stroke="oklch(62% 0.14 55)" stroke-width="1.5"/>
+            <path d="M16 33 Q21 36 26 33" stroke="oklch(62% 0.14 55)" stroke-width="1.5" fill="none"/>
+          </svg>
+        </div>
+        Cafetalera El Carmen
+      </div>
+      <p>Café de altura cultivado con amor en la Sierra Norte de Puebla. Tres generaciones, un solo compromiso: la excelencia en cada taza.</p>
+    </div>
+    <div>
+      <p class="footer-col-title">Navegación</p>
+      <ul class="footer-links">
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#proceso">Nuestro proceso</a></li>
+        <li><a href="#variedades">Variedades</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Productos</p>
+      <ul class="footer-links">
+        <li><a href="#variedades">Gran Reserva</a></li>
+        <li><a href="#variedades">Tradición</a></li>
+        <li><a href="#variedades">Natural</a></li>
+        <li><a href="#contacto">Mayoreo</a></li>
+        <li><a href="#contacto">Envíos</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Legal</p>
+      <ul class="footer-links">
+        <li><a href="#">Aviso de Privacidad</a></li>
+        <li><a href="#">Términos de Uso</a></li>
+        <li><a href="#">Política de Envíos</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 Cafetalera El Carmen. Todos los derechos reservados.</p>
+    <div class="social-links">
+      <a href="#" class="social-link" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <a href="#" class="social-link" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+      </a>
+      <a href="#" class="social-link" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== ADMIN PANEL ==================== -->
+<div class="admin-overlay" id="adminOverlay">
+  <div class="admin-panel">
+    <!-- Auth -->
+    <div class="admin-auth" id="adminAuth">
+      <h2>Panel de Administración</h2>
+      <p>Ingresa la contraseña para acceder al panel</p>
+      <div class="admin-auth-form">
+        <input class="admin-input" type="password" id="adminPass" placeholder="Contraseña"
+          onkeydown="if(event.key==='Enter')checkPass()">
+        <p class="admin-auth-error" id="authError">Contraseña incorrecta</p>
+        <button class="admin-apply-btn" onclick="checkPass()">Acceder</button>
+        <button onclick="closeAdmin()" style="color:var(--text-muted);font-family:var(--font-ui);font-size:.75rem;letter-spacing:.1em;cursor:pointer;margin-top:4px;">Cancelar</button>
+      </div>
+    </div>
+    <!-- Content -->
+    <div id="adminContent" style="display:none">
+      <div class="admin-header">
+        <h2 class="admin-title">⚙ Panel de Administración</h2>
+        <span class="admin-close" onclick="closeAdmin()">✕</span>
+      </div>
+      <div class="admin-tabs">
+        <div class="admin-tab active"  onclick="switchTab('textos')">Textos</div>
+        <div class="admin-tab"         onclick="switchTab('imagenes')">Imágenes</div>
+        <div class="admin-tab"         onclick="switchTab('colores')">Colores</div>
+        <div class="admin-tab"         onclick="switchTab('secciones')">Secciones</div>
+      </div>
+
+      <!-- TAB: TEXTOS -->
+      <div class="admin-section active" id="tab-textos">
+        <div class="admin-grid">
+          <div class="admin-field">
+            <label class="admin-label">Título Hero</label>
+            <input class="admin-input" id="edit-heroTitle" value="Café nacido entre las nubes">
+          </div>
+          <div class="admin-field">
+            <label class="admin-label">Subtítulo Hero</label>
+            <input class="admin-input" id="edit-heroSubtitle" value="Cultivado a más de 1,600 metros de altitud...">
+          </div>
+          <div class="admin-field">
+            <label class="admin-label">Título Nosotros</label>
+            <input class="admin-input" id="edit-aboutTitle" value="La tierra que nos dio raíces">
+          </div>
+          <div class="admin-field">
+            <label class="admin-label">Texto Nosotros</label>
+            <input class="admin-input" id="edit-aboutText" value="En las faldas de la Sierra Norte de Puebla...">
+          </div>
+          <div class="admin-field">
+            <label class="admin-label">Cita destacada</label>
+            <input class="admin-input" id="edit-aboutQuote" value="Cada grano es el resultado de un año entero de cuidado...">
+          </div>
+          <div class="admin-field">
+            <label class="admin-label">Nombre Variedad Principal</label>
+            <input class="admin-input" id="edit-variety1Name" value="Gran Reserva El Carmen">
+          </div>
+        </div>
+        <button class="admin-apply-btn" onclick="applyTexts()">Aplicar Cambios de Texto</button>
+      </div>
+
+      <!-- TAB: IMÁGENES -->
+      <div class="admin-section" id="tab-imagenes">
+        <p style="font-family:var(--font-ui);font-size:.75rem;color:var(--text-muted);margin-bottom:20px;letter-spacing:.05em;">
+          Tamaños recomendados: Hero 1920×1080px · Proceso 800×1067px · Galería 800×600px
+        </p>
+        <div class="admin-img-grid">
+          <div class="admin-img-item">
+            <img class="admin-img-preview" id="prev-hero" src="images/cafetal01.png" alt="Hero">
+            <span class="admin-label">Hero (fondo principal)</span>
+            <label class="admin-img-btn">Cambiar
+              <input type="file" accept="image/*" style="display:none"
+                onchange="changeImage(event,'heroBg','prev-hero')">
+            </label>
+          </div>
+          <div class="admin-img-item">
+            <img class="admin-img-preview" id="prev-about" src="images/imagen02.png" alt="Nosotros">
+            <span class="admin-label">Imagen Nosotros</span>
+            <label class="admin-img-btn">Cambiar
+              <input type="file" accept="image/*" style="display:none"
+                onchange="changeImgSrc(event,'img-about-main','prev-about')">
+            </label>
+          </div>
+          <div class="admin-img-item">
+            <img class="admin-img-preview" id="prev-parallax" src="images/imagen_04.png" alt="CTA">
+            <span class="admin-label">Fondo CTA Parallax</span>
+            <label class="admin-img-btn">Cambiar
+              <input type="file" accept="image/*" style="display:none"
+                onchange="changeImage(event,'parallaxBg','prev-parallax')">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: COLORES -->
+      <div class="admin-section" id="tab-colores">
+        <p style="font-family:var(--font-ui);font-size:.75rem;color:var(--text-muted);margin-bottom:24px;letter-spacing:.05em;">Personaliza la paleta de colores del sitio en tiempo real</p>
+        <div class="admin-color-row">
+          <div class="admin-color-item">
+            <input type="color" id="color-amber" value="#C8860F" onchange="applyColor('--amber',this.value)">
+            <label>Ámbar (acento)</label>
+          </div>
+          <div class="admin-color-item">
+            <input type="color" id="color-gold" value="#D4A843" onchange="applyColor('--gold',this.value)">
+            <label>Dorado</label>
+          </div>
+          <div class="admin-color-item">
+            <input type="color" id="color-espresso" value="#1a1008" onchange="applyColor('--espresso',this.value)">
+            <label>Espresso (fondo)</label>
+          </div>
+          <div class="admin-color-item">
+            <input type="color" id="color-cream" value="#F5EFE0" onchange="applyColor('--cream',this.value)">
+            <label>Crema (texto)</label>
+          </div>
+        </div>
+        <button class="admin-apply-btn" onclick="resetColors()">Restablecer Colores</button>
+      </div>
+
+      <!-- TAB: SECCIONES -->
+      <div class="admin-section" id="tab-secciones">
+        <p style="font-family:var(--font-ui);font-size:.75rem;color:var(--text-muted);margin-bottom:24px;letter-spacing:.05em;">Muestra u oculta secciones del sitio</p>
+        <div class="admin-grid">
+          <div class="admin-field">
+            <label class="admin-label" style="display:flex;align-items:center;gap:12px;cursor:pointer;">
+              <input type="checkbox" checked onchange="toggleSection('stats-bar',this.checked)" style="width:18px;height:18px;accent-color:var(--amber);">
+              Barra de estadísticas
+            </label>
+          </div>
+          <div class="admin-field">
+            <label class="admin-label" style="display:flex;align-items:center;gap:12px;cursor:pointer;">
+              <input type="checkbox" checked onchange="toggleSection('nosotros',this.checked)" style="width:18px;height:18px;accent-color:var(--amber);">
+              Sección Nosotros
+            </label>
+          </div>
+          <div class="admin-field">
+            <label class="admin-label" style="display:flex;align-items:center;gap:12px;cursor:pointer;">
+              <input type="checkbox" checked onchange="toggleSection('proceso',this.checked)" style="width:18px;height:18px;accent-color:var(--amber);">
+              Sección Proceso
+            </label>
+          </div>
+          <div class="admin-field">
+            <label class="admin-label" style="display:flex;align-items:center;gap:12px;cursor:pointer;">
+              <input type="checkbox" checked onchange="toggleSection('variedades',this.checked)" style="width:18px;height:18px;accent-color:var(--amber);">
+              Sección Variedades
+            </label>
+          </div>
+          <div class="admin-field">
+            <label class="admin-label" style="display:flex;align-items:center;gap:12px;cursor:pointer;">
+              <input type="checkbox" checked onchange="toggleSection('galeria',this.checked)" style="width:18px;height:18px;accent-color:var(--amber);">
+              Galería
+            </label>
+          </div>
+          <div class="admin-field">
+            <label class="admin-label" style="display:flex;align-items:center;gap:12px;cursor:pointer;">
+              <input type="checkbox" checked onchange="toggleSection('contacto',this.checked)" style="width:18px;height:18px;accent-color:var(--amber);">
+              Sección Contacto
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Set hero & parallax backgrounds via JS (paths relative to HTML) -->
+<script>
+  document.getElementById('heroBg').style.backgroundImage     = "url('images/cafetal01.png')";
+  document.getElementById('parallaxBg').style.backgroundImage = "url('images/imagen_04.png')";
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
